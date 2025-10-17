@@ -1,0 +1,21 @@
+Zápas mezi: Gaba a Vojta
+Vítěz: Gaba
+--------------------------
+Zápas mezi: david a ivan
+Vítěz: david
+--------------------------
+=== Nový zápas ===
+Maximus vs Commodus
+Maximus zasadil 8 poškození (22 HP)
+Commodus zasadil 7 poškození (23 HP)
+Maximus zasadil 5 poškození (17 HP)
+Commodus zasadil 4 poškození (19 HP)
+Maximus zasadil 8 poškození (9 HP)
+Commodus zasadil 5 poškození (14 HP)
+Maximus zasadil 4 poškození (5 HP)
+Commodus zasadil 6 poškození (8 HP)
+Maximus zasadil 4 poškození (1 HP)
+Commodus zasadil 6 poškození (2 HP)
+Maximus zasadil 4 poškození (0 HP)
+Vítěz: Maximus
+--------------------------
